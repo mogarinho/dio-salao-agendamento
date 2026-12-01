@@ -9,6 +9,12 @@ Solução ponta a ponta desenvolvida no bootcamp **Bradesco - Agentes de IA do Z
 
 ---
 
+### 🗄️ Destaque Técnico: Modelagem e Consultas SQL
+Este projeto tem como núcleo a **modelagem relacional e análise de dados em SQL** para o fluxo de um salão de estética e beleza, com:
+- **DDL e carga de dados** em `banco_salao.sql` (`CATEGORIAS`, `SERVICOS`, `ITENS_AGENDAMENTO`, `AGENDAMENTOS` e `CLIENTES`)
+- **Consultas analíticas e operacionais** em `minhas_consultas.sql` e apoio de prompts em `consultas_copilot.md`
+- **Interface web de apoio** em `index.html` (apenas camada visual/simulação de agendamento, sem backend próprio)
+
 ## 🎯 Por que este projeto existe?
 
 A maioria dos cursos de tecnologia ensina SQL utilizando bases sintéticas e lúdicas (como Pokémons ou inventários fictícios em inglês). Este projeto nasceu da necessidade de:
