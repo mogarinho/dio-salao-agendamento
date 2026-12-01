@@ -19,7 +19,7 @@ SELECT
     preco,
     tempo_estimado_min
 FROM servicos
-WHERE preco <= 150.00
+WHERE preco <= 100.00
 ORDER BY preco, nome_servico;
 
 -- 3. Consultar a agenda com os dados dos clientes.
