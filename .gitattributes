@@ -7,8 +7,7 @@ index.html linguist-detectable=false#
 *.html linguist-detectable=false
 *.css linguist-detectable=false
 
-#o Linguist trata SQL de forma especial 
-nas estatísticas de linguagem e muitas vezes
+#o Linguist trata SQL de forma especial nas estatísticas de linguagem e muitas vezes
 exige declarar explicitamente que arquivos .sql
 devem ser detectados (linguist-detectable=true)
 e/ou atribuir a linguagem (linguist-language=SQL),
