@@ -1,3 +1,21 @@
-index.html linguist-detectable=false
+#Isto diz ao Linguist (o analisador de linguagens 
+do GitHub) para excluir HTML e CSS da contagem principal
+de linguagens do repositório, sem apagar os
+ficheiros (index.html, estilos, etc.).
+index.html linguist-detectable=false#
+
 *.html linguist-detectable=false
 *.css linguist-detectable=false
+
+#o Linguist trata SQL de forma especial 
+nas estatísticas de linguagem e muitas vezes
+exige declarar explicitamente que arquivos .sql
+devem ser detectados (linguist-detectable=true)
+e/ou atribuir a linguagem (linguist-language=SQL),
+além de enfrentar atrasos de cache no GitHub. Além
+disso, se um arquivo for muito grande, tiver linhas
+muito longas ou estiver em um caminho que o Linguist 
+ignore, ele pode não aparecer na barra mesmo após um commit.#
+
+*.sql linguist-detectable=true
+*.sql linguist-language=SQL
