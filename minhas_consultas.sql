@@ -13,6 +13,7 @@ FROM servicos AS s
 INNER JOIN categorias AS c ON c.id_categoria = s.id_categoria
 ORDER BY c.nome, s.nome_servico, s.preco;
 
+
 -- 2. Encontrar servicos com preco de ate R$ 100,00.
 SELECT
     nome_servico,
