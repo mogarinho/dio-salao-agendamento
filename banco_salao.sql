@@ -14,6 +14,7 @@ CREATE TABLE IF NOT EXISTS categorias (
     descricao VARCHAR(255)
 );
 
+
 -- Tabela de Serviços detalhados com valores
 CREATE TABLE IF NOT EXISTS servicos (
     id_servico INT PRIMARY KEY AUTO_INCREMENT,
