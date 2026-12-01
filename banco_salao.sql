@@ -76,7 +76,7 @@ INSERT INTO categorias (id_categoria, nome, descricao) VALUES
 -- ------------------------------------------------------------------------------
 INSERT INTO servicos (id_categoria, subcategoria, nome_servico, tipo_variacao, nivel_acabamento, preco, tempo_estimado_min) VALUES
 -- Só Manicure
-(1, 'Manicure', 'Manicure Tradicional', 'Sem Alongamento', 'Simples', 40.00, 45),
+(1, 'Manicure', 'Manicure Tradicional', 'Sem Alongamento', 'Simples', 50.00, 55),
 (1, 'Manicure', 'Alongamento Fibra de Vidro', 'Fibra de Vidro', 'Simples', 145.00, 120),
 (1, 'Manicure', 'Alongamento Fibra de Vidro', 'Fibra de Vidro', 'Normais', 160.00, 130),
 (1, 'Manicure', 'Alongamento Fibra de Vidro', 'Fibra de Vidro', 'Extravagantes', 175.00, 150),
